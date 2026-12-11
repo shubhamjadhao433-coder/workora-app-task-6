@@ -1,0 +1,5 @@
+{
+  "name": "Hello Again",
+  "description": "Sign-up and login app with email and password validation, accessible Show/Hide password toggle, and salted SHA-256 account storage.",
+  "requestFramePermissions": []
+}
